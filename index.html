@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <!-- --- Technical SEO Metadata --- -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alahari Badhrinath | AI, ML & Data Analytics Portfolio</title>
+
+    <meta name="description"
+        content="Professional portfolio of Alahari Badhrinath, showcasing expertise in Artificial Intelligence, Machine Learning, Data Analytics, and Web Development. View projects, certifications, and contact info.">
+    <meta name="keywords"
+        content="Alahari Badhrinath, Portfolio, AI Engineer, Machine Learning, Data Analytics, Python, Web Developer, Health and Hygiene, Spam Classification">
+    <meta name="author" content="Alahari Badhrinath">
+    <link rel="canonical" href="https://alaharibadhrinath.github.io/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://alaharibadhrinath.github.io/">
+    <meta property="og:title" content="Alahari Badhrinath | AI, ML & Data Analytics Portfolio">
+    <meta property="og:description"
+        content="Explore Alahari Badhrinath's projects, skills, and certifications in Artificial Intelligence, Data Analytics, and Machine Learning.">
+    <meta property="og:image" content="profile.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://alaharibadhrinath.github.io/">
+    <meta property="twitter:title" content="Alahari Badhrinath | AI, ML & Data Analytics Portfolio">
+    <meta property="twitter:description"
+        content="Explore Alahari Badhrinath's projects, skills, and certifications in Artificial Intelligence, Data Analytics, and Machine Learning.">
+    <meta property="twitter:image" content="profile.png">
+
+    <!-- --- Stylesheets --- -->
+    <!-- Custom theme switcher script run immediately to prevent FOUC -->
+    <script src="darkmode.js"></script>
+
+    <!-- Google Fonts -->
+    <!-- Preload fonts to optimize page load speeds -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Icons: Remixicon and Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Third Party Libraries: AOS (Animate on Scroll) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS styles -->
+    <link href="style.css" rel="stylesheet">
+    <link href="responsive.css" rel="stylesheet">
+    <link href="animation.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- --- Premium Loader / Preloader --- -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <img src="logo-light.png" alt="Alahari Badhrinath Logo">
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- --- Scroll Progress Bar --- -->
+    <div class="scroll-progress-container">
+        <div id="scroll-progress" class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- --- Interactive Mouse Glow Background --- -->
+    <div id="mouse-glow" class="mouse-glow"></div>
+
+    <!-- --- Header / Navigation --- -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#hero" class="logo-link" aria-label="AB Monogram Homepage">
+                <img src="logo-light.png" alt="Alahari Badhrinath Logo">
+            </a>
+
+            <nav id="nav-menu" class="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Switch Mode">
+                    <i class="ri-moon-line"></i>
+                </button>
+                <button id="nav-toggle" class="nav-toggle-btn" aria-label="Open Mobile Navigation">
+                    <i class="ri-menu-line"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- --- Hero Section --- -->
+    <section id="hero" class="hero">
+        <div id="particles-js"></div>
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+                    <span class="hero-greeting">Welcome to my space</span>
+                    <h1 class="hero-name">Alahari Badhrinath</h1>
+                    <div class="hero-designation">
+                        Specialist in <span class="typed-text"></span>
+                    </div>
+                    <p class="hero-desc">
+                        A passionate computer science student and technician bridging modern software architecture with
+                        predictive intelligence, machine learning, and comprehensive data visualization.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#resume" class="btn btn-primary">Download Resume <i class="ri-download-line"></i></a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch <i class="ri-mail-line"></i></a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://www.linkedin.com/in/badhrinath-alahari-121204328/" target="_blank"
+                            rel="noopener" class="social-icon" aria-label="LinkedIn Profile"><i
+                                class="ri-linkedin-fill"></i></a>
+                        <a href="https://github.com/AlahariBadhrinath" target="_blank" rel="noopener"
+                            class="social-icon" aria-label="GitHub Profile"><i class="ri-github-line"></i></a>
+                        <a href="mailto:badhri2904.alahari@gmail.com" class="social-icon" aria-label="Send Email"><i
+                                class="ri-mail-send-line"></i></a>
+                        <a href="tel:+918790079929" class="social-icon" aria-label="Call Mobile Phone"><i
+                                class="ri-phone-line"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="hero-image-container">
+                        <img src="profile.png" alt="Alahari Badhrinath Professional Portrait" class="hero-img">
+                    </div>
+                    <div class="hero-image-frame"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- About Section --- -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Biography</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-stats" data-aos="fade-right" data-aos-delay="200">
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="3">0</span>
+                        <span class="stat-label">Core Projects</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="15">0</span>
+                        <span class="stat-label">Coding Repos</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="1000">0</span>
+                        <span class="stat-label">Hours Coded</span>
+                    </div>
+                </div>
+
+                <div class="about-bio" data-aos="fade-left" data-aos-delay="200">
+                    <h3>Turning Data into Insights, and Ideas into Intelligent Solutions.</h3>
+                    <p class="about-highlight">
+                        Hello! I'm Alahari Badhrinath, a passionate Computer Science and Engineering student at SRM
+                        Institute of Science and Technology, Chennai, with a strong interest in Artificial Intelligence,
+                        Machine Learning, Data Analytics, and Full-Stack Web Development.
+                    </p>
+                    <p class="about-text">
+                        I enjoy solving real-world problems by building intelligent, user-focused applications. My
+                        journey in technology has allowed me to work on projects involving AI-powered chatbots, machine
+                        learning models, data analysis, SQL databases, and modern web development, helping me strengthen
+                        both my analytical thinking and software development skills.
+                    </p>
+                    <p class="about-text">
+                        I continuously explore new technologies, improve my programming abilities, and expand my
+                        knowledge through hands-on projects and professional certifications from organizations such as
+                        IBM, Deloitte, and Intellipaat. I believe in writing clean, efficient code and creating
+                        solutions that are practical, scalable, and impactful.
+                    </p>
+                    <p class="about-text">
+                        As an aspiring software engineer and data professional, I am eager to contribute to innovative
+                        teams, learn from experienced professionals, and build technology that creates meaningful value.
+                    </p>
+                    <a href="#contact" class="btn btn-gold" style="align-self: flex-start; margin-top: 1rem;">Let's
+                        Collaborate <i class="ri-arrow-right-line"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Skills Section --- -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Aptitude</span>
+                <h2 class="section-title">My Skills</h2>
+            </div>
+
+            <div class="skills-container" data-aos="fade-up" data-aos-delay="200">
+                <div class="skills-tabs">
+                    <button class="tab-btn active" data-category="programming">Languages</button>
+                    <button class="tab-btn" data-category="databases">Databases & Tools</button>
+                    <button class="tab-btn" data-category="technical">Technical Domains</button>
+                    <button class="tab-btn" data-category="soft">Soft Skills</button>
+                </div>
+
+                <!-- Languages Tab Panel -->
+                <div id="programming" class="skills-content active">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Python</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-value="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">HTML5 / CSS3</span>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-value="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">JavaScript (ES6)</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-value="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">SQL</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-value="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Databases & Frameworks Tab Panel -->
+                <div id="databases" class="skills-content">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">MySQL</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-value="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Git & GitHub</span>
+                            <span class="skill-percentage">88%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-value="88"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">VS Code / IDEs</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-value="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Power BI</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-value="80"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Domains Tab Panel -->
+                <div id="technical" class="skills-content">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Machine Learning</span>
+                            <span class="skill-percentage">88%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-value="88"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Data Analytics</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-value="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">REST APIs</span>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-value="75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Data Visualization</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-value="80"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills Tab Panel -->
+                <div id="soft" class="skills-content">
+                    <div class="soft-skills-grid">
+                        <span class="soft-skill-tag">Leadership</span>
+                        <span class="soft-skill-tag">Teamwork</span>
+                        <span class="soft-skill-tag">Communication</span>
+                        <span class="soft-skill-tag">Problem Solving</span>
+                        <span class="soft-skill-tag">Critical Thinking</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Education Section --- -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Milestones</span>
+                <h2 class="section-title">Education</h2>
+            </div>
+
+            <div class="timeline">
+                <!-- Milestone 1: SRM IST -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2022 - 2026</span>
+                        <h4>B.Tech in Computer Science</h4>
+                        <h5>SRM Institute of Science and Technology, Ramapuram, Chennai</h5>
+                        <p>Pursuing undergraduate specialization, building core foundations in database architectures,
+                            software design paradigms, machine learning models, and analytical programming.</p>
+                    </div>
+                </div>
+
+                <!-- Milestone 2: Sri Krishna Chaitanya JC -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2020 - 2022</span>
+                        <h4>Intermediate (MPC)</h4>
+                        <h5>Sri Krishna Chaitanya Junior College, Nellore, AP</h5>
+                        <p>Completed secondary intermediate board studies majoring in Mathematics, Physics, and
+                            Chemistry (MPC) with high mathematical and physics bases.</p>
+                    </div>
+                </div>
+
+                <!-- Milestone 3: Silpa EM High School -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">Completed 2019</span>
+                        <h4>Secondary Schooling</h4>
+                        <h5>Silpa E.M. High School, Nellore, AP</h5>
+                        <p>Completed primary and secondary school education, establishing fundamental competencies in
+                            mathematics, science, and computer logic.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Projects Section --- -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-img-container">
+                        <img src="healthhygiene.png" alt="Health and Hygiene Interface Preview" class="project-img">
+                    </div>
+                    <div class="project-details">
+                        <h4 class="project-title">Health and Hygiene</h4>
+                        <p class="project-desc">An interactive web platform designed to promote personal wellness,
+                            sanitary practices, and community health awareness.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Wellness</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/AlahariBadhrinath/Healthandhygiene" target="_blank"
+                                rel="noopener" class="project-link" aria-label="GitHub Repository"><i
+                                    class="ri-github-line"></i>
+                                Repository</a>
+                            <a href="https://badhri2904alahari-dotcom.github.io/Healthandhygiene/" target="_blank"
+                                rel="noopener" class="project-preview-btn" aria-label="Preview Project"><i
+                                    class="ri-external-link-line"></i>
+                                Preview Project</a>
+                            <button class="read-more-btn" data-project="healthhygiene">Read More <i
+                                    class="ri-arrow-right-up-line"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-img-container">
+                        <img src="spam.jpg" alt="Machine Learning Email Classifier Preview" class="project-img">
+                    </div>
+                    <div class="project-details">
+                        <h4 class="project-title">Spam Classification</h4>
+                        <p class="project-desc">Supervised ML classifier pipeline developed in Python to distinguish
+                            spam message vectors from ham with high accuracy.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">NumPy</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">ML</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/AlahariBadhrinath" target="_blank" rel="noopener"
+                                class="project-link" aria-label="GitHub Repository"><i class="ri-github-line"></i>
+                                Repository</a>
+                            <button class="read-more-btn" data-project="spam">Read More <i
+                                    class="ri-arrow-right-up-line"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-img-container">
+                        <img src="jobspace.jpg" alt="Job Space Website Interface Preview" class="project-img">
+                    </div>
+                    <div class="project-details">
+                        <h4 class="project-title">Job Space</h4>
+                        <p class="project-desc">A recruiter-friendly platform enabling candidates to filter vacancies
+                            and review employer profiles dynamically.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/AlahariBadhrinath" target="_blank" rel="noopener"
+                                class="project-link" aria-label="GitHub Repository"><i class="ri-github-line"></i>
+                                Repository</a>
+                            <button class="read-more-btn" data-project="jobspace">Read More <i
+                                    class="ri-arrow-right-up-line"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Certifications Section --- -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Credentials</span>
+                <h2 class="section-title">Certifications</h2>
+            </div>
+
+            <div class="certs-grid">
+                <!-- Cert 1 -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-img-container">
+                        <img src="IBM.jpg" alt="IBM SQL Certification Document preview" class="cert-img">
+                        <div class="cert-overlay">
+                            <i class="ri-zoom-in-line cert-view-icon"></i>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">IBM</span>
+                        <h4 class="cert-title">SQL for Data Science</h4>
+                        <p>Completed IBM's SQL and Relational Databases 101 certification, gaining hands-on knowledge of
+                            SQL, relational database concepts, database design, and efficient data querying for
+                            real-world applications.</p>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cert-img-container">
+                        <img src="Deloitte.jpg" alt="Deloitte NLP Certificate preview" class="cert-img">
+                        <div class="cert-overlay">
+                            <i class="ri-zoom-in-line cert-view-icon"></i>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">Deloitte</span>
+                        <h4 class="cert-title">Natural Language Processing</h4>
+                        <p>Completed Deloitte's Data Analytics Job Simulation (Forage), where I gained hands-on
+                            experience in data analysis and forensic technology, strengthening my analytical,
+                            problem-solving, and data interpretation skills through real-world business simulation
+                            tasks.</p>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cert-img-container">
+                        <img src="intellipaat.jpg" alt="Intellipaat Data Analytics Certificate preview"
+                            class="cert-img">
+                        <div class="cert-overlay">
+                            <i class="ri-zoom-in-line cert-view-icon"></i>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">Intellipaat</span>
+                        <h4 class="cert-title">Data Analytics Specialist</h4>
+                        <p>Completed Intellipaat's Introduction to Natural Language Processing (NLP) certification,
+                            gaining practical knowledge of text processing, NLP techniques, and AI concepts for
+                            developing intelligent language-based applications.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Resume Section --- -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Curriculum Vitae</span>
+                <h2 class="section-title">My Resume</h2>
+            </div>
+
+            <div class="resume-preview-container" data-aos="fade-up">
+                <!-- Apple-style Document sheet container -->
+                <div class="resume-sheet">
+                    <!-- Apple Toolbar header mockup -->
+                    <div class="resume-sheet-bar">
+                        <div class="bar-dots">
+                            <span class="dot-red"></span>
+                            <span class="dot-yellow"></span>
+                            <span class="dot-green"></span>
+                        </div>
+                        <span class="bar-title">Resume_Alahari_Badhrinath.pages</span>
+                        <div class="bar-actions">
+                            <i class="ri-zoom-in-line"></i>
+                            <i class="ri-fullscreen-line"></i>
+                        </div>
+                    </div>
+
+                    <!-- The actual paper sheet contents -->
+                    <div class="resume-paper">
+                        <div class="paper-header">
+                            <div class="header-main">
+                                <h1>Alahari Badhrinath</h1>
+                                <span class="paper-subtitle">Specialist in AI, ML & Data Analytics</span>
+                            </div>
+                            <div class="header-contacts">
+                                <span><i class="ri-phone-fill"></i> +91 8790079929</span>
+                                <span><i class="ri-mail-fill"></i> badhri2904.alahari@gmail.com</span>
+                                <span><i class="ri-map-pin-2-fill"></i> Chennai, India</span>
+                                <span><i class="ri-linkedin-box-fill"></i>
+                                    linkedin.com/in/badhrinath-alahari-121204328/</span>
+                            </div>
+                        </div>
+
+                        <div class="paper-grid">
+                            <!-- Left Column: Education & Certifications -->
+                            <div class="paper-col-left">
+                                <div class="paper-section">
+                                    <h3 class="paper-sec-title">Education</h3>
+                                    <div class="paper-item">
+                                        <span class="item-date">2022 - 2026</span>
+                                        <h4 class="item-name">B.TECH in Computer Science</h4>
+                                        <span class="item-inst">SRM Institute of Science and Technology, Chennai</span>
+                                        <p class="item-desc">Specializing in software systems, database schemas, machine
+                                            learning models, and web architecture.</p>
+                                    </div>
+                                    <div class="paper-item">
+                                        <span class="item-date">2020 - 2022</span>
+                                        <h4 class="item-name">Intermediate (MPC)</h4>
+                                        <span class="item-inst">Sri Krishna Chaitanya Junior College, Nellore, AP</span>
+                                        <p class="item-desc">Completed secondary intermediate board studies majoring in
+                                            Mathematics, Physics, and Chemistry (MPC) with high analytical foundations.
+                                        </p>
+                                    </div>
+                                    <div class="paper-item">
+                                        <span class="item-date">Completed 2019</span>
+                                        <h4 class="item-name">Secondary Schooling</h4>
+                                        <span class="item-inst">Silpa E.M. High School, Nellore, AP</span>
+                                        <p class="item-desc">Established core logic, mathematical bases, and computer
+                                            literacy foundations.</p>
+                                    </div>
+                                </div>
+
+                                <div class="paper-section">
+                                    <h3 class="paper-sec-title">Certifications</h3>
+                                    <div class="paper-item">
+                                        <h4 class="item-name">SQL for Data Science</h4>
+                                        <span class="item-inst">IBM Professional Certification</span>
+                                        <p class="item-desc">Completed IBM's SQL and Relational Databases 101
+                                            certification, gaining hands-on knowledge of SQL, relational concepts,
+                                            database design, and efficient querying.</p>
+                                    </div>
+                                    <div class="paper-item">
+                                        <h4 class="item-name">Natural Language Processing</h4>
+                                        <span class="item-inst">Deloitte Forensic Job Simulation</span>
+                                        <p class="item-desc">Completed Deloitte's Data Analytics Job Simulation
+                                            (Forage), gaining hands-on experience in data analysis, forensic technology,
+                                            and real-world business simulation tasks.</p>
+                                    </div>
+                                    <div class="paper-item">
+                                        <h4 class="item-name">Data Analytics Specialist</h4>
+                                        <span class="item-inst">Intellipaat Certification</span>
+                                        <p class="item-desc">Completed Intellipaat's Introduction to Natural Language
+                                            Processing (NLP) certification, gaining practical knowledge of text
+                                            processing, NLP techniques, and AI concepts.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Right Column: Summary & Technical Skills & Soft Skills -->
+                            <div class="paper-col-right">
+                                <div class="paper-section">
+                                    <h3 class="paper-sec-title">Professional Summary</h3>
+                                    <p class="paper-summary-text">
+                                        Passionate Computer Science and Engineering student with deep interests in
+                                        Artificial Intelligence, Machine Learning, Data Analytics, and Full-Stack Web
+                                        Development. Expert at translating data matrices into actionable insights, and
+                                        ideas into scalable intelligent workflows.
+                                    </p>
+                                </div>
+
+                                <div class="paper-section">
+                                    <h3 class="paper-sec-title">Technical Expertise</h3>
+                                    <div class="skills-block">
+                                        <div class="skill-category">
+                                            <h5>Languages & DBs</h5>
+                                            <div class="skill-tags">
+                                                <span>Python</span>
+                                                <span>SQL</span>
+                                                <span>HTML5 / CSS3</span>
+                                                <span>JavaScript (ES6)</span>
+                                            </div>
+                                        </div>
+                                        <div class="skill-category" style="margin-top: 1.2rem;">
+                                            <h5>AI & Data Science</h5>
+                                            <div class="skill-tags">
+                                                <span>Machine Learning</span>
+                                                <span>Natural Language Processing</span>
+                                                <span>AIML</span>
+                                                <span>Data Modeling</span>
+                                            </div>
+                                        </div>
+                                        <div class="skill-category" style="margin-top: 1.2rem;">
+                                            <h5>Libraries & Tools</h5>
+                                            <div class="skill-tags">
+                                                <span>NumPy</span>
+                                                <span>Pandas</span>
+                                                <span>Scikit-learn</span>
+                                                <span>NLTK</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="paper-section">
+                                    <h3 class="paper-sec-title">Soft Skills</h3>
+                                    <div class="skill-tags soft">
+                                        <span>Leadership</span>
+                                        <span>Teamwork</span>
+                                        <span>Critical Thinking</span>
+                                        <span>Communication</span>
+                                        <span>Problem Solving</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="resume.pdf" download="Resume_Alahari_Badhrinath.pdf" class="btn btn-gold btn-large">
+                    <i class="ri-download-2-line"></i> Download Resume PDF
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Contact Section --- -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Reach Out</span>
+                <h2 class="section-title">Contact Me</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <div>
+                        <h3>Let's start a project together</h3>
+                        <p class="contact-desc">
+                            Have an interesting project proposal or a recruitment opening in Artificial Intelligence,
+                            Machine Learning, Data Analytics, or Frontend Development? Fill out the form or reach out
+                            via direct coordinates.
+                        </p>
+                    </div>
+
+                    <div class="contact-methods">
+                        <!-- Phone -->
+                        <div class="contact-method-item">
+                            <div class="contact-method-icon">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            <div class="contact-method-details">
+                                <h5>Phone</h5>
+                                <a href="tel:+918790079929">+91 8790079929</a>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="contact-method-item">
+                            <div class="contact-method-icon">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            <div class="contact-method-details">
+                                <h5>Email</h5>
+                                <a href="mailto:badhri2904.alahari@gmail.com">badhri2904.alahari@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="contact-method-item">
+                            <div class="contact-method-icon">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            <div class="contact-method-details">
+                                <h5>Location</h5>
+                                <p>Chennai, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Wrapper -->
+                <div class="contact-form-container" data-aos="fade-left">
+                    <form id="contact-form" autocomplete="off" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="form-name" class="form-input" placeholder=" " required>
+                            <label for="form-name" class="form-label">Full Name</label>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="form-email" class="form-input" placeholder=" " required>
+                            <label for="form-email" class="form-label">Email Address</label>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="form-subject" class="form-input" placeholder=" " required>
+                            <label for="form-subject" class="form-label">Subject</label>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="form-message" class="form-input" rows="4" placeholder=" " required></textarea>
+                            <label for="form-message" class="form-label">Your Message</label>
+                            <span class="form-error"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Submit Message <i class="ri-send-plane-2-line"></i>
+                        </button>
+
+                        <div id="form-status" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Footer --- -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+
+                    <p>Building high-performance data systems, machine learning models, and recruiter-friendly web
+                        architectures.</p>
+                </div>
+                <div>
+                    <h5 class="footer-heading">Sections</h5>
+                    <div class="footer-links">
+                        <a href="#hero" class="footer-link">Home</a>
+                        <a href="#about" class="footer-link">About</a>
+                        <a href="#skills" class="footer-link">Skills</a>
+                        <a href="#education" class="footer-link">Education</a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="footer-heading">Work</h5>
+                    <div class="footer-links">
+                        <a href="#projects" class="footer-link">Projects</a>
+                        <a href="#certifications" class="footer-link">Certifications</a>
+                        <a href="#resume" class="footer-link">Resume</a>
+                        <a href="#contact" class="footer-link">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="copyright">&copy; 2026 Alahari Badhrinath. All rights reserved.</span>
+                <div class="hero-socials" style="margin-top: 0;">
+                    <a href="https://www.linkedin.com/in/badhrinath-alahari-121204328/" target="_blank" rel="noopener"
+                        aria-label="LinkedIn profile link"><i class="ri-linkedin-fill"></i></a>
+                    <a href="https://github.com/AlahariBadhrinath" target="_blank" rel="noopener"
+                        aria-label="GitHub profile link"><i class="ri-github-line"></i></a>
+                    <a href="mailto:badhri2904.alahari@gmail.com" aria-label="Send email link"><i
+                            class="ri-mail-line"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- Project Details Modal Dialog --- -->
+    <div id="project-modal" class="modal-overlay">
+        <div class="modal-container">
+            <button class="modal-close" aria-label="Close project details"><i class="ri-close-line"></i></button>
+            <img src="" alt="" class="modal-hero-img">
+            <div class="modal-body">
+                <span class="modal-category"></span>
+                <h3 class="modal-title"></h3>
+                <div class="modal-meta"><i class="ri-calendar-line"></i> Milestone Project</div>
+                <p class="modal-desc"></p>
+
+                <div class="modal-tech-list">
+                    <h5>Technologies Utilized</h5>
+                    <div class="modal-tech-tags">
+                        <!-- Populated by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="modal-actions">
+                    <a href="" target="_blank" rel="noopener" class="btn btn-primary modal-link-github"><i
+                            class="ri-github-line"></i> GitHub Repo</a>
+                    <a href="" target="_blank" rel="noopener" class="btn btn-secondary modal-link-demo"><i
+                            class="ri-external-link-line"></i> Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- --- Certification Lightbox Overlay --- -->
+    <div id="cert-lightbox" class="lightbox-overlay">
+        <div class="lightbox-container">
+            <button class="lightbox-close" aria-label="Close Lightbox"><i class="ri-close-line"></i></button>
+            <img src="" alt="" id="lightbox-img" class="lightbox-img">
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- --- Back To Top Action Button --- -->
+    <button id="back-to-top" class="back-to-top" aria-label="Scroll back to top">
+        <i class="ri-arrow-up-line"></i>
+    </button>
+
+    <!-- --- Third-Party Animation Libraries Scripts --- -->
+    <!-- Typed.js for terminal text inputs -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!-- Particles.js for hero background points -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <!-- Vanilla Tilt.js for 3D card movement -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+    <!-- Animate On Scroll (AOS) for trigger reveals -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <!-- GSAP for micro-animation scripting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <!-- --- Portfolio Custom Script Modules --- -->
+    <!-- Initialize AOS, GSAP, and general elements -->
+    <script src="scroll.js"></script>
+    <script src="typing.js"></script>
+    <script src="particles.js"></script>
+    <script src="app.js"></script>
+
+    <script>
+        // Initialize AOS animations on load
+        window.addEventListener('DOMContentLoaded', () => {
+            if (typeof AOS !== 'undefined') {
+                AOS.init({
+                    offset: 120,
+                    delay: 0,
+                    duration: 800,
+                    easing: 'ease-in-out',
+                    once: true,
+                    mirror: false
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

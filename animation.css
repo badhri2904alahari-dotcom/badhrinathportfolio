@@ -1,0 +1,215 @@
+/* 
+================================================================
+   ALAHARI BADHRINATH - PORTFOLIO ANIMATIONS STYLESHEET
+   Features: Micro-interactions, custom scroll animations, fade effects,
+             interactive transitions, custom loaders.
+================================================================
+*/
+
+/* --- Micro-interactions & Hovers --- */
+.hover-lift {
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+}
+
+/* Ripple Button Effect styling */
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background-color: rgba(214, 179, 106, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s ease-out, height 0.6s ease-out;
+    z-index: -1;
+}
+
+.btn:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* Glassmorphism card subtle glow animation */
+@keyframes borderGlow {
+    0% {
+        border-color: rgba(214, 179, 106, 0.2);
+    }
+    50% {
+        border-color: rgba(214, 179, 106, 0.5);
+    }
+    100% {
+        border-color: rgba(214, 179, 106, 0.2);
+    }
+}
+
+.border-glow-active {
+    animation: borderGlow 3s infinite ease-in-out;
+}
+
+/* --- Basic Fade & Slide Animations --- */
+.fade-in {
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.fade-in-delay-1 {
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+}
+
+.fade-in-delay-2 {
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards;
+}
+
+.fade-in-delay-3 {
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* --- Loading Animation & Screen --- */
+.preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #0F0E0D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99999;
+    transition: opacity 0.6s cubic-bezier(0.25, 0.8, 0.25, 1), visibility 0.6s;
+}
+
+.preloader.fade-out {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.loader-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.loader-logo {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: pulseLogo 2s infinite ease-in-out;
+}
+
+.loader-logo img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+.loader-logo .theme-logo-stroke {
+    stroke: #FFFFFF !important;
+}
+
+.loader-bar {
+    width: 150px;
+    height: 2px;
+    background-color: rgba(214, 179, 106, 0.1);
+    position: relative;
+    overflow: hidden;
+    border-radius: 1px;
+}
+
+.loader-progress {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0;
+    background-color: var(--accent);
+    animation: loaderFill 2.5s cubic-bezier(0.1, 0.8, 0.1, 1) forwards;
+}
+
+@keyframes pulseLogo {
+    0% {
+        transform: scale(0.95);
+        opacity: 0.6;
+    }
+    50% {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(0.95);
+        opacity: 0.6;
+    }
+}
+
+@keyframes loaderFill {
+    0% {
+        width: 0%;
+    }
+    100% {
+        width: 100%;
+    }
+}
+
+/* --- Interactive Hover Cards (Projects / Certificates) --- */
+.card-scale {
+    transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.card-scale:hover {
+    transform: scale(1.02);
+}
